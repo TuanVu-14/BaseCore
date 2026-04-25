@@ -1,0 +1,22 @@
+/* src/customer.css */
+.product-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: 1rem;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0,0,0,0.1) !important;
+}
+.product-card img {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    height: 200px;
+    object-fit: cover;
+}
+.btn-outline-primary {
+    border-radius: 2rem;
+    padding: 0.5rem 1rem;
+}
+.navbar-brand {
+    letter-spacing: 1px;
+}
